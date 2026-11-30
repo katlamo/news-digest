@@ -32,6 +32,7 @@ Wired | https://www.wired.com/feed/tag/ai/latest/rss
 NVIDIA Technical Blog | https://developer.nvidia.com/blog/feed/
 NVIDIA Blog (corporate) | https://blogs.nvidia.com/feed/
 Microsoft Research Blog | https://www.microsoft.com/en-us/research/blog/feed/
+Arxiv | https://rss.arxiv.org/rss/cs.AI
 
 TLDR AI | https://tldr.tech/api/rss/ai
 
