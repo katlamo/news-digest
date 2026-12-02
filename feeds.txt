@@ -6,6 +6,7 @@ Andrej Karpathy | https://karpathy.bearblog.dev/feed/
 Lilian Weng | https://lilianweng.github.io/index.xml
 Scott Aaronson | https://scottaaronson.blog/?feed=rss2
 
+Sean Goedecke | https://www.seangoedecke.com/rss.xml
 Simon Willison | https://simonwillison.net/atom/everything/
 OpenAI | https://openai.com/news/rss.xml
 Mistral AI | https://mistral.ai/news/rss
@@ -15,22 +16,20 @@ Hamel Husain | https://hamel.dev/index.xml
 Eugene Yan | https://eugeneyan.com/rss/
 Phil Schmid	| https://www.philschmid.de/rss
 Latent Space | https://www.latent.space/feed
-Chip Huyen | https://chiphuyen.substack.com/feed
+#Chip Huyen | https://chiphuyen.substack.com/feed
 Ahead of AI (Sebastian Raschka) | https://magazine.sebastianraschka.com/feed
-Cameron Wolfe | https://cameronrwolfe.substack.com/feed
+#Cameron Wolfe | https://cameronrwolfe.substack.com/feed
 One Useful Thing | https://www.oneusefulthing.org/feed
 Hugging Face Blog | https://huggingface.co/blog/feed.xml
-Import AI (Jack Clark) | https://importai.substack.com/feed
+Import AI (Jack Clark) | https://importai.substack.com
 LessWrong forum | https://www.lesswrong.com/feed.xml
-Jan Leike | https://aligned.substack.com/feed
+Jan Leike | https://aligned.substack.com
 Epochai predictions | https://epoch.ai/atom.xml
 The next web | https://thenextweb.com/feed
 Nature | https://www.nature.com/nmat.rss
 The Decoder AI news | https://the-decoder.com/feed/
-TechCrunchAI | https://techcrunch.com/category/artificial-intelligence/feed/
 Wired | https://www.wired.com/feed/tag/ai/latest/rss
 NVIDIA Technical Blog | https://developer.nvidia.com/blog/feed/
-NVIDIA Blog (corporate) | https://blogs.nvidia.com/feed/
 Microsoft Research Blog | https://www.microsoft.com/en-us/research/blog/feed/
 #Arxiv | https://rss.arxiv.org/rss/cs.AI
 
@@ -44,11 +43,10 @@ Deepmind | https://deepmind.google/blog/rss.xml
 # News
 The Information | https://www.theinformation.com/feed
 MIT Technology Review | https://www.technologyreview.com/feed
-LWN.net | https://lwn.net/headlines/rss
-#Neowin | https://www.neowin.net/news/rss/               
+LWN.net | https://lwn.net/headlines/rss          
 SafeDep | https://safedep.io/rss.xml                      
 
-Hacker News (200+) | https://hnrss.org/newest?points=200
+Hacker News (300+) | https://hnrss.org/newest?points=300
 
 # ───────── (Twitter): no free RSS ─────────
 # @amasad           (Amjad Masad, CEO Replit)
